@@ -1,0 +1,207 @@
+﻿/* Hobron professional theme — overrides and helpers for Bootstrap
+   - Uses CSS variables for easy brand updates
+   - Lightweight overrides: navbar, hero, cards, tables, badges, footer, agenda
+*/
+
+:root {
+    --hobron-brand: #0b3d91; /* primary brand (deep navy) */
+    --hobron-accent: #00a3e0; /* accent (bright cyan) */
+    --hobron-muted: #6c757d; /* muted text */
+    --hobron-bg: #f6f8fb; /* page background */
+    --hobron-card-bg: #ffffff; /* card background */
+    --hobron-shadow: 0 6px 18px rgba(11, 61, 145, 0.06);
+    --hobron-radius: 10px;
+    --hobron-focus: 0 0 0 0.2 rgba(10, 59, 145, 0.12);
+    --hobron-success: #198754;
+}
+
+/* Base page */
+html, body {
+    height: 100%;
+    background-color: var(--hobron-bg);
+    color: #212529;
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #fff;
+    box-shadow: 0 1px 0 rgba(16,24,40,0.04);
+}
+
+.navbar-brand {
+    color: var(--hobron-brand) !important;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    font-size: 1.125rem;
+}
+
+.navbar .nav-link {
+    color: rgba(0,0,0,0.65) !important;
+    margin-right: 0.25rem;
+}
+
+    .navbar .nav-link:hover {
+        color: var(--hobron-brand) !important;
+    }
+
+/* Hero / Lead */
+.display-4 {
+    color: var(--hobron-brand);
+    font-weight: 700;
+}
+
+.lead {
+    color: rgba(0,0,0,0.7);
+    font-size: 1.05rem;
+}
+
+/* Hero card (if used) */
+.hero {
+    background: linear-gradient(90deg, rgba(11,61,145,0.02), rgba(0,163,224,0.02));
+    border-radius: var(--hobron-radius);
+    padding: 2rem;
+    box-shadow: var(--hobron-shadow);
+}
+
+/* Images */
+.img-fluid {
+    border-radius: 8px;
+    max-height: 380px;
+    object-fit: cover;
+}
+
+/* Cards */
+.card {
+    background-color: var(--hobron-card-bg);
+    border: 0;
+    border-radius: 0.75rem;
+    box-shadow: var(--hobron-shadow);
+}
+
+    .card .card-body {
+        padding: 1.25rem;
+    }
+
+/* Agenda section */
+.agenda-section {
+    margin-top: 2.5rem;
+}
+
+    .agenda-section .card {
+        background: linear-gradient(180deg, #ffffff, #fbfdff);
+    }
+
+    .agenda-section h3.h5 {
+        color: var(--hobron-brand);
+        font-weight: 600;
+    }
+
+    .agenda-section time {
+        color: var(--hobron-muted);
+        font-weight: 600;
+    }
+
+/* Buttons */
+.btn-primary {
+    background-color: var(--hobron-brand);
+    border-color: var(--hobron-brand);
+    box-shadow: none;
+}
+
+    .btn-primary:hover {
+        background-color: #082a6a;
+        border-color: #082a6a;
+    }
+
+.btn-outline-secondary {
+    color: rgba(0,0,0,0.7);
+    border-color: rgba(0,0,0,0.12);
+}
+
+/* Tables */
+.table {
+    background: transparent;
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+    .table thead th {
+        background-color: transparent;
+        color: rgba(0,0,0,0.7);
+        font-weight: 600;
+        border-bottom: 2px solid rgba(10,59,145,0.06);
+    }
+
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: rgba(11,61,145,0.02);
+}
+
+.table tbody td {
+    vertical-align: middle;
+}
+
+/* Badges */
+.badge {
+    font-weight: 600;
+    letter-spacing: 0.2px;
+}
+
+.badge-cloud {
+    background-color: #e7f3ff;
+    color: var(--hobron-brand);
+}
+
+.badge-software {
+    background-color: #fff4e6;
+    color: #b36b00;
+}
+
+.badge-security {
+    background-color: #fff1f0;
+    color: #8b1f1f;
+}
+
+.badge-ai {
+    background-color: #f0f9f8;
+    color: #0b7a5a;
+}
+
+/* Footer */
+.footer {
+    background: #fff;
+    border-top: 1px solid rgba(16,24,40,0.04);
+    padding: 1.25rem 0;
+    color: var(--hobron-muted);
+}
+
+/* Accessibility focus */
+:focus {
+    outline: none;
+    box-shadow: var(--hobron-focus);
+    border-radius: 6px;
+}
+
+/* Utilities */
+.text-muted {
+    color: var(--hobron-muted) !important;
+}
+
+/* Responsive tweaks */
+@media (max-width: 767.98px) {
+    .img-fluid {
+        max-height: 220px;
+    }
+
+    .display-4 {
+        font-size: 1.75rem;
+    }
+}
+
+/* Small helpers for Views/Events/Index */
+.events-table-caption {
+    font-size: 0.95rem;
+    color: var(--hobron-muted);
+}

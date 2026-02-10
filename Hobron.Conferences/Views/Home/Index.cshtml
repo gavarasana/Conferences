@@ -1,0 +1,37 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="container py-5">
+    <div class="row align-items-center">
+        <div class="col-md-6">
+            <h1 class="display-4">Hobron, Inc.</h1>
+            <p class="lead">
+                Hobron, Inc. is the leading expert in hosting technology and software conferences across the country.
+                We design immersive programs that bring together developers, engineering leaders, and technology partners
+                for hands-on workshops, deep technical sessions, and high-value networking.
+            </p>
+
+            <ul>
+                <li>Nationwide conferences and regional technical events</li>
+                <li>Curated tracks, hands-on labs, and industry-leading speakers</li>
+                <li>Opportunities for learning, hiring, and partner collaboration</li>
+            </ul>
+
+            <p>
+                <a class="btn btn-primary" href="/Events" role="button">Explore upcoming events</a>
+                <a class="btn btn-outline-secondary ms-2" href="/Home/Privacy" role="button">Privacy Policy</a>
+            </p>
+        </div>
+
+        <div class="col-md-6 text-center">
+            <img src="~/images/conference_room.jpg"
+                 alt="Modern conference room set up for a technology event"
+                 class="img-fluid rounded shadow-sm" />
+            <p class="text-muted small mt-2">A Hobron conference venue prepared for sessions and workshops.</p>
+        </div>
+    </div>
+
+    @* Insert sample agenda partial *@
+    @await Html.PartialAsync("_Agenda")
+</div>
