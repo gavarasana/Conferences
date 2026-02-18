@@ -1,9 +1,11 @@
 using System.Diagnostics;
 using Hoborn.Conferences.Models;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Authorization;
 
 namespace Hoborn.Conferences.Controllers
 {
+    [AllowAnonymous]
     public class HomeController : Controller
     {
         public IActionResult Index()
